@@ -1,0 +1,6 @@
+{
+  "name": "Chuẩn Công HR — Tự động Phân ca & Tính công Excel",
+  "description": "Ứng dụng xử lý bảng chấm công đa sheet từ máy chấm công: tự động nhận diện ca (HC, C1, C2, C3), tính tổng giờ hành chính, đi muộn, về sớm, tăng ca ngày/đêm và xuất file Excel chuẩn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
